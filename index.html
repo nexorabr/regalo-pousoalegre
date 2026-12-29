@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Regalo Café | Pouso Alegre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--e:#20140e;--f:#8e1f3d;--a:#2a9bd8;--c:#f5ece0;--v:#e9dcc8;--m:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}
+body{font-family:'Albert Sans',sans-serif;background:var(--c);color:var(--e);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.05}
+.w{padding:64px var(--m)}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+.b{display:inline-block;background:var(--f);color:#fff;padding:14px 22px;font-weight:700;text-decoration:none;border-radius:4px;border:0;font:inherit;font-weight:700;cursor:pointer}
+.b.a{background:var(--a);color:#06202e}
+header.top{background:var(--e);color:var(--c)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px var(--m);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+nav a{color:var(--c);text-decoration:none}nav .b{padding:9px 14px;font-size:13px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .pic{aspect-ratio:4/3}
+.hero .tx{padding:34px var(--m) 52px}
+.hero h1{font-size:clamp(44px,12vw,92px);margin-bottom:16px}
+.hero h1 em{font-style:normal;color:#ff9db6}
+.hero p{max-width:34ch;opacity:.9;margin-bottom:24px}
+.hero .b{margin-right:8px;margin-bottom:8px}
+.nota{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:15px;opacity:.85}.nota b{font-family:'Rozha One';font-size:34px;color:#ffd06a;font-weight:400}
+.frase{background:var(--f);color:#fff;text-align:center;padding:72px var(--m)}
+.frase p{font-family:'Rozha One';font-size:clamp(28px,8vw,52px);line-height:1.12;max-width:20ch;margin:auto}
+h2{font-size:clamp(34px,9vw,60px);margin-bottom:10px}
+.sub{max-width:36ch;margin-bottom:34px;opacity:.8}
+.cards{display:grid;gap:34px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 2px 0 var(--v)}
+.card .pic{aspect-ratio:1/1}.ct{padding:22px 22px 26px}.ct .n{color:var(--f);font-weight:700;letter-spacing:.14em}
+.ct h3{font-size:30px;margin:4px 0 8px}.ct p{margin-bottom:18px;opacity:.85}
+.loja{background:var(--e);color:var(--c)}
+.loja .pic{aspect-ratio:4/5;margin-bottom:26px;border-radius:6px}
+.loja p{margin-bottom:12px;max-width:40ch;opacity:.92}.loja h2{color:#ffd06a}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gal img{width:100%;aspect-ratio:1/1.15;object-fit:cover;border-radius:4px}
+.dep{background:var(--v)}
+.dep blockquote{background:#fff;border-left:6px solid var(--a);padding:24px 22px;margin-bottom:20px;font-size:20px;font-family:'Rozha One',serif;line-height:1.3}
+.dep cite{display:block;font-family:'Albert Sans';font-size:14px;font-style:normal;margin-top:12px;opacity:.7}
+.dep .st{color:#e8a100;letter-spacing:3px;font-size:18px}
+.ped{background:var(--a);color:#06202e}
+.ped form{background:#fff;padding:24px 20px;border-radius:6px;color:var(--e)}
+fieldset{border:0;padding:0;margin-bottom:16px}legend{font-weight:700;margin-bottom:10px}
+fieldset label{display:block;border:2px solid var(--v);border-radius:6px;padding:12px 14px;margin-bottom:8px;cursor:pointer}
+fieldset label input{margin-right:10px}
+label:has(input[type=checkbox]:checked){background:var(--e);color:#fff;border-color:var(--e)}
+label:has(:focus-visible){outline:3px solid var(--f)}
+form input[type=text]{width:100%;padding:12px;border:2px solid var(--v);border-radius:6px;font:inherit;margin:6px 0 14px}
+[data-msg]{background:var(--c);padding:14px;border-radius:6px;margin-bottom:16px;font-size:15px}
+.duv details{border-bottom:1px solid #cdbda3;padding:18px 0}.duv summary{font-weight:700;cursor:pointer;font-size:19px}.duv p{margin-top:10px;opacity:.85}
+.hor{background:var(--e);color:var(--c)}
+.hor ul{list-style:none;padding:0;margin:20px 0;max-width:420px}.hor li{display:flex;justify-content:space-between;border-bottom:1px solid #4a372b;padding:12px 0}
+.hor .b{margin-top:10px}
+footer{background:#120a06;color:#b9a891;padding:30px var(--m) 40px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;text-align:center;z-index:9;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 20px #0005}
+.fixo.on{transform:none}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:88vh}.hero .pic{aspect-ratio:auto;order:2}.hero .tx{align-self:center;padding:60px 6vw}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.w{padding:90px 6vw}.gal{grid-template-columns:repeat(3,1fr)}.loja .in{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.loja .pic{margin:0}.fixo{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<header class="top"><nav><a href="#">Regalo Café</a><a data-btn data-botao-topo class="b a" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp</a></nav>
+<div class="hero"><div class="pic"><img src="img/topo.jpg" alt="Cheesecake de frutas vermelhas"></div>
+<div class="tx"><h1 data-abre="0">Hora do <em>café</em> no Centro.</h1><p data-abre="1">Cheesecake, bolos, sodas coloridas e café com pão na R. Bom Jesus, em Pouso Alegre.</p>
+<div data-cta-topo data-abre="2"><a data-btn class="b" href="#pedido">Montar meu pedido</a><a data-btn class="b a" href="#cardapio">Ver o que tem</a></div>
+<div class="nota" data-abre="3"><b>4,6</b><span>nota no Google, em 102 avaliações</span></div></div></div></header>
+<section class="frase"><p data-palavras>Um café para frequentar sempre, com um doce na mesa.</p></section>
+<section class="w" id="cardapio"><h2>O que tem na casa</h2><p class="sub">Seis jeitos de começar o pedido. Toque e a mensagem já vai pronta para o WhatsApp.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/cheesecake.jpg" alt="Cheesecake de frutas vermelhas" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Cheesecake de frutas vermelhas</h3><p>Fatia com calda por cima e por baixo. Pede com café e senta sem pressa.</p><a data-btn class="b" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cheesecake%20de%20frutas%20vermelhas" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo com cobertura branca" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Bolo com cobertura branca</h3><p>Massa fofinha e cobertura escorrendo. Bom para a mesa do lanche de tarde.</p><a data-btn class="b" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20com%20cobertura%20branca" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/sodas.jpg" alt="Sodas coloridas" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Sodas coloridas</h3><p>Azul, laranja e verde, bem geladas. Para o calor de Pouso Alegre ou para tirar foto.</p><a data-btn class="b" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sodas%20coloridas" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café com pão" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Café com pão</h3><p>Para começar a manhã: xícara de café preto e pão na chapa.</p><a data-btn class="b" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20com%20p%C3%A3o" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de bolos e tortas" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Vitrine de bolos e tortas</h3><p>Tem torta e bolo inteiro na vitrine. Pergunte o que saiu hoje.</p><a data-btn class="b" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Vitrine%20de%20bolos%20e%20tortas" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/pizza.jpg" alt="Pizza e bebida" loading="lazy"></div><div class="ct"><span class="n">06</span><h3>Pizza e bebida</h3><p>Pizza de tomate para o almoço rápido, com uma bebida gelada do lado.</p><a data-btn class="b" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Pizza%20e%20bebida" target="_blank" rel="noopener">Pedir este</a></div></article></div></section>
+<section class="w loja"><div class="in"><div class="pic" data-entra="foto"><img src="img/loja.jpg" alt="Letreiro Regalo Café" loading="lazy"></div><div><h2>Passa aqui</h2><p>R. Bom Jesus, 413, Centro, Pouso Alegre, MG.</p><p>Um espaço pequeno e aconchegante, bom para um café rápido ou uma conversa mais longa.</p><p>Quer garantir o seu doce favorito? Chame antes no WhatsApp.</p></div></div></section>
+<section class="w"><h2>Da nossa mesa</h2><p class="sub">Um pouco do que sai da cozinha.</p><div class="gal"><img src="img/g1.jpg" alt="" loading="lazy"><img src="img/g2.jpg" alt="" loading="lazy"><img src="img/g3.jpg" alt="" loading="lazy"><img src="img/g4.jpg" alt="" loading="lazy"><img src="img/g5.jpg" alt="" loading="lazy"><img src="img/g6.jpg" alt="" loading="lazy"></div></section>
+<section class="w dep"><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google.</p>
+<blockquote data-entra="sobe"><span class="st">★★★★★</span><br>Ambiente simples mas confortável como um bom café pede!<cite>Arthur S., no Google</cite></blockquote>
+<blockquote data-entra="sobe"><span class="st">★★★★★</span><br>Lugar aconchegante, ótimo serviço. Um café pra frequentar sempre!<cite>Pedro R., no Google</cite></blockquote></section>
+<section class="w ped" id="pedido"><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e envie. Os valores e o que tem hoje vêm na resposta.</p>
+<form data-pedido="5535997574043" data-oi="Oi, Regalo Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="cheesecake" checked>Cheesecake</label><label><input type="checkbox" value="bolo">Bolo</label><label><input type="checkbox" value="soda colorida">Soda colorida</label><label><input type="checkbox" value="café com pão">Café com pão</label><label><input type="checkbox" value="torta da vitrine">Torta da vitrine</label><label><input type="checkbox" value="pizza">Pizza</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Regalo Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="b" href="https://wa.me/5535997574043" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w duv"><h2>Dúvidas</h2><details><summary>Como faço o pedido?</summary><p>Monte o pedido acima e envie pelo WhatsApp. A resposta chega por lá.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores vêm na resposta.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abrem?</summary><p>De segunda a sexta, das 8h às 18h. Sábado, das 9h às 12h30. Domingo fechado.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá sim: R. Bom Jesus, 413, Centro, Pouso Alegre.</p></details></section>
+<section class="w hor"><h2>Horário e endereço</h2><ul><li><span>Segunda a sexta</span><b>8h às 18h</b></li><li><span>Sábado</span><b>9h às 12h30</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><p>R. Bom Jesus, 413, Centro, Pouso Alegre, MG, 37550-001</p><a data-btn class="b a" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></section>
+<footer>Regalo Café, R. Bom Jesus, 413, Centro, Pouso Alegre, MG.<div style="height:70px"></div></footer>
+<a data-btn class="b fixo" id="fx" href="https://wa.me/5535997574043?text=Oi%2C%20Regalo%20Caf%C3%A9%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
